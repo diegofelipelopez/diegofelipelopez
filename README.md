@@ -1,7 +1,7 @@
 # Diego Felipe López
 ### Analista en Ciberseguridad & Infraestructura TI 🛡️
 
-Profesional técnico enfocado en Ciberseguridad. Aplico mi experiencia administrando infraestructura real para construir entornos seguros, automatizar procesos de respuesta a incidentes y explotar vulnerabilidades en laboratorios controlados.
+Tecnólogo en Infraestructura TIC y estudiante de Ingeniería de Sistemas enfocado en Ciberseguridad. Aplico mi experiencia administrando infraestructura real para construir entornos seguros, automatizar procesos de respuesta a incidentes y explotar vulnerabilidades en laboratorios controlados.
 
 ---
 
